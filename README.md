@@ -135,21 +135,6 @@ Sou **desenvolvedora full stack** e trabalho com **front-end e back-end todos os
   <img src="https://streak-stats.demolab.com?user=ribcarol&hide_border=true&background=FDF2F8&ring=BE185D&fire=EC4899&currStreakLabel=BE185D&sideLabels=3B1033&currStreakNum=3B1033&sideNums=3B1033&dates=9D174D&stroke=F9A8D4" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ribcarol&bg_color=FDF2F8&color=3B1033&line=EC4899&point=BE185D&area=true&area_color=F9A8D4&hide_border=true&title_color=BE185D" alt="Activity graph" />
-</p>
-
----
-
-### 🐍 Watch the snake eat my contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribcarol/ribcarol/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/ribcarol/ribcarol/output/github-snake.svg" alt="Snake eating contributions" />
-  </picture>
-</p>
-
 ---
 
 <p align="center">
