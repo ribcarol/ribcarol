@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="400" viewBox="0 0 820 400" role="img" aria-label="Animated terminal: Caroline Castello, full stack developer moving into DevOps">
+<defs>
+<linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#EC4899"/><stop offset="1" stop-color="#7C3AED"/>
+</linearGradient>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+<feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#BE185D" flood-opacity="0.35"/>
+</filter>
+</defs>
+<rect x="10" y="10" width="800" height="376" rx="16" fill="#1E0B1C" filter="url(#shadow)"/>
+<rect x="10" y="10" width="800" height="376" rx="16" fill="none" stroke="url(#glow)" stroke-width="2" opacity="0.9">
+<animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+</rect>
+<path d="M10 26 a16 16 0 0 1 16 -16 h768 a16 16 0 0 1 16 16 v20 h-800 z" fill="#3B1033"/>
+<circle cx="38" cy="30" r="6.5" fill="#FB7185"/><circle cx="60" cy="30" r="6.5" fill="#F9A8D4"/><circle cx="82" cy="30" r="6.5" fill="#FBCFE8"/>
+<text x="410.0" y="35" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" fill="#F9A8D4">caroline@devops: ~</text>
+<clipPath id="c0"><rect x="30" y="72" height="28" width="0">
+<animate attributeName="width" dur="18.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0.0000;0.0333;0.0611;0.9333;1.0000" values="0;0;110.0;110.0;0"/>
+</rect></clipPath>
+<g clip-path="url(#c0)" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5">
+<text x="34" y="92" fill="#EC4899" font-weight="bold">❯</text>
+<text x="60" y="92" fill="#FDF2F8">whoami</text>
+</g>
+<text x="60" y="119" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5" opacity="0"><tspan fill="#F472B6">caroline castello</tspan><tspan fill="#FDF2F8"> · full stack developer · front-end + back-end</tspan>
+<animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.1056;0.1194;0.9333;1.0000" values="0;0;1;1;0"/>
+</text>
+<clipPath id="c2"><rect x="30" y="126" height="28" width="0">
+<animate attributeName="width" dur="18.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0.0000;0.1556;0.2056;0.9333;1.0000" values="0;0;250.0;250.0;0"/>
+</rect></clipPath>
+<g clip-path="url(#c2)" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5">
+<text x="34" y="146" fill="#EC4899" font-weight="bold">❯</text>
+<text x="60" y="146" fill="#FDF2F8">docker compose up -d</text>
+</g>
+<text x="60" y="173" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5" opacity="0"><tspan fill="#86EFAC">✔ </tspan><tspan fill="#FDF2F8">api  </tspan><tspan fill="#86EFAC">✔ </tspan><tspan fill="#FDF2F8">web  </tspan><tspan fill="#86EFAC">✔ </tspan><tspan fill="#FDF2F8">nginx</tspan><tspan fill="#C9A3BD">   running as non-root 🔒</tspan>
+<animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.2556;0.2694;0.9333;1.0000" values="0;0;1;1;0"/>
+</text>
+<clipPath id="c4"><rect x="30" y="180" height="28" width="0">
+<animate attributeName="width" dur="18.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0.0000;0.3056;0.3333;0.9333;1.0000" values="0;0;140.0;140.0;0"/>
+</rect></clipPath>
+<g clip-path="url(#c4)" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5">
+<text x="34" y="200" fill="#EC4899" font-weight="bold">❯</text>
+<text x="60" y="200" fill="#FDF2F8">pytest -q</text>
+</g>
+<text x="60" y="227" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5" opacity="0"><tspan fill="#86EFAC">3,400+ passed</tspan><tspan fill="#C9A3BD">  ·  lint ok  ·  types ok</tspan>
+<animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.3667;0.3806;0.9333;1.0000" values="0;0;1;1;0"/>
+</text>
+<clipPath id="c6"><rect x="30" y="234" height="28" width="0">
+<animate attributeName="width" dur="18.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0.0000;0.4111;0.4886;0.9333;1.0000" values="0;0;360.0;360.0;0"/>
+</rect></clipPath>
+<g clip-path="url(#c6)" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5">
+<text x="34" y="254" fill="#EC4899" font-weight="bold">❯</text>
+<text x="60" y="254" fill="#FDF2F8">security-audit --deps --secrets</text>
+</g>
+<text x="60" y="281" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5" opacity="0"><tspan fill="#86EFAC">0 critical</tspan><tspan fill="#C9A3BD">  ·  RBAC on 600+ routes  ·  OWASP ASVS</tspan>
+<animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.5333;0.5472;0.9333;1.0000" values="0;0;1;1;0"/>
+</text>
+<clipPath id="c8"><rect x="30" y="288" height="28" width="0">
+<animate attributeName="width" dur="18.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0.0000;0.5833;0.6383;0.9333;1.0000" values="0;0;270.0;270.0;0"/>
+</rect></clipPath>
+<g clip-path="url(#c8)" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5">
+<text x="34" y="308" fill="#EC4899" font-weight="bold">❯</text>
+<text x="60" y="308" fill="#FDF2F8">git checkout -b devops</text>
+</g>
+<text x="60" y="335" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5" opacity="0"><tspan fill="#FDF2F8">Switched to a new branch </tspan><tspan fill="#F472B6">'devops'</tspan><tspan fill="#FDF2F8"> 🚀</tspan>
+<animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.6778;0.6917;0.9333;1.0000" values="0;0;1;1;0"/>
+</text>
+<g opacity="0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15.5">
+<animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.7222;0.7278;0.9333;1.0000" values="0;0;1;1;0"/>
+<text x="34" y="362" fill="#EC4899" font-weight="bold">❯</text>
+<rect x="60" y="348" width="9" height="18" fill="#F472B6">
+<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+</rect>
+</g>
+</svg>
