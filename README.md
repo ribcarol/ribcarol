@@ -14,6 +14,10 @@
   <img src="https://komarev.com/ghpvc/?username=ribcarol&style=for-the-badge&color=EC4899&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Animated terminal showing Caroline's daily workflow" width="100%" />
+</p>
+
 ---
 
 ### 🌸 About me
@@ -60,6 +64,10 @@ Sou **desenvolvedora full stack** e trabalho com **front-end e back-end todos os
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="./assets/road-to-devops.svg" alt="Road to DevOps: Docker, DevSecOps and CI/CD in use; Kubernetes, Terraform and AWS in progress" width="100%" />
+</p>
 
 ---
 
@@ -133,6 +141,17 @@ Sou **desenvolvedora full stack** e trabalho com **front-end e back-end todos os
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ribcarol&hide_border=true&background=FDF2F8&ring=BE185D&fire=EC4899&currStreakLabel=BE185D&sideLabels=3B1033&currStreakNum=3B1033&sideNums=3B1033&dates=9D174D&stroke=F9A8D4" alt="GitHub streak" />
+</p>
+
+---
+
+### 🐍 Watch the snake eat my contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribcarol/ribcarol/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/ribcarol/ribcarol/output/github-snake.svg" alt="Snake eating contributions" />
+  </picture>
 </p>
 
 ---
