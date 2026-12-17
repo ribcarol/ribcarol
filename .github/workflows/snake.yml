@@ -1,8 +1,12 @@
 name: Generate snake animation
 
-# Manual only for now: GitHub Actions is paused on this account until billing is fixed.
 on:
+  schedule:
+    - cron: "0 */12 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
